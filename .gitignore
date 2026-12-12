@@ -1,0 +1,8 @@
+# Public repo: only the files the page needs. Notes, prompts and masters stay on the Mac.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/demo-assets/
+!/scroll-build/
+.DS_Store
