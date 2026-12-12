@@ -6,7 +6,7 @@ ScrollBuild.create('#house-build', {
   finishedImage: 'scroll-build/stills/finished.jpg',    // shown instead of the build when reduced motion is on
   alt: 'A luxury home in the Cape Winelands being built, from open land to finished house',
   scrollScreens: 5,                                     // how many screens of scrolling the build takes
-  phone: { scrollScreens: 10, pause: .6 },               // phones: longer scroll, longer stop at each stage (desktop pause is .24)
+  phone: { scrollScreens: 5, pause: 0 },                 // phones: no pause between stages, it felt stuck under a thumb (desktop pause is .24)
   focus: { x: 0.62, y: 0.7 },                           // which part stays in view when the picture is cropped
   colors: { panel: '#1a222b', text: '#ffffff', muted: '#b4bec8', accent: '#6fd0d8', 'button-text': '#10202a' },
   button: { label: 'Get a quote', href: '#quote' },
